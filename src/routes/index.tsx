@@ -31,6 +31,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/quote-form";
 import { WorkGallery } from "@/components/work-gallery";
+import { PageMotion } from "@/components/page-motion";
 import { business, serviceQuoteUrl } from "@/lib/business";
 import stage from "@/assets/dj-stage.jpg.asset.json";
 import technical from "@/assets/technical-work.jpg.asset.json";
@@ -144,6 +145,7 @@ function Index() {
   const [menuOpen, setMenuOpen] = useState(false);
   return (
     <>
+      <PageMotion />
       <header className="site-header" id="inicio">
         <div className="container-shell header-inner">
           <Wordmark />

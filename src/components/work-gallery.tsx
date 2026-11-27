@@ -5,6 +5,8 @@ import liveVideo from "@/assets/live-performance.mp4.asset.json";
 import highlightsVideo from "@/assets/event-highlights.mp4.asset.json";
 import livePoster from "@/assets/live-performance-poster.jpg.asset.json";
 import highlightsPoster from "@/assets/event-highlights-poster.jpg.asset.json";
+import presentationVideo from "@/assets/event-presentation.mp4.asset.json";
+import presentationPoster from "@/assets/event-presentation-poster.jpg.asset.json";
 
 function VideoCard({
   title,
@@ -108,6 +110,13 @@ export function WorkGallery() {
               duration="0:10"
               src={highlightsVideo.url}
               poster={highlightsPoster.url}
+            />
+            <VideoCard
+              title="Entretenimiento en primera persona"
+              subtitle="Animación y ambiente en eventos reales"
+              duration="0:42"
+              src={presentationVideo.url}
+              poster={presentationPoster.url}
             />
           </div>
         ) : (

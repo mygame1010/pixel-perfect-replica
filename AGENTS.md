@@ -37,3 +37,4 @@ use the editor.
 - Keep commercial values and WhatsApp message creation in the browser-safe business module so forms and service links share one source of truth.
 - Use native video playback with no source until requested, so uploaded clips do not download or play automatically.
 - Use the global stylesheet for semantic design tokens and shared presentation rules, and Button variants for interactive controls.
+- Keep scroll effects in PageMotion using IntersectionObserver and a passive progress listener; leave content visible without JavaScript and honor reduced-motion preferences.
