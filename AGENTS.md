@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,12 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- Keep this commercial demo on the index route with anchor navigation because its brief explicitly requires a single scrolling page.
+- Keep commercial values and WhatsApp message creation in the browser-safe business module so forms and service links share one source of truth.
+- Use native video playback with no source until requested, so uploaded clips do not download or play automatically.
+- Use the global stylesheet for semantic design tokens and shared presentation rules, and Button variants for interactive controls.
